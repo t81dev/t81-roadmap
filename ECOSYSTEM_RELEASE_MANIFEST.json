@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T19:01:49Z",
+  "generated_at_utc": "2026-12-07T21:06:19Z",
   "runtime_contract": {
     "tag": "runtime-contract-v0.5",
     "contract_version": "2026-02-08-v5",
@@ -11,7 +11,7 @@
     "owner": "t81-roadmap"
   },
   "repo_pins": {
-    "t81-foundation": "db5683ca42ebcb2bcd89fbe9cfc6c64bd123c0b7",
+    "t81-foundation": "f66a7548ec9fd09cd3f82f8fcc14af7285c6794d",
     "t81-vm": "4e2bba639d05249722db847563ae37991289ea52",
     "t81-lang": "bcce8e729595df8fdcf92ad81c0c751fe0d928d6",
     "t81-python": "3f576442ed6776a560c4a2daf3f505a31ff97ddf",
@@ -20,15 +20,15 @@
     "ternary-tools": "a7359f98a0218466a37755851f0610f2c2e3830b",
     "ternary-pager": "8d8ec206cac812bd52798a9fbddf40466ccc71e8",
     "t81-benchmarks": "106ef7f6e7e2831a15dcda5c47011904094b8ccc",
-    "t81-roadmap": "f94d983cdff914772e626d129ff2a206f5caa924"
+    "t81-roadmap": "c1993024c225455ef8bf4c04a3a5739d29708513"
   },
   "ci_evidence": [
     {
       "repo": "t81dev/t81-foundation",
       "workflow": "runtime-contract",
       "conclusion": "success",
-      "run_url": "https://github.com/t81dev/t81-foundation/actions/runs/47855010263",
-      "completed_at_utc": "2026-12-07T15:31:15Z"
+      "run_url": "https://github.com/t81dev/t81-foundation/actions/runs/47914867062",
+      "completed_at_utc": "2026-12-07T20:44:41Z"
     },
     {
       "repo": "t81dev/t81-vm",

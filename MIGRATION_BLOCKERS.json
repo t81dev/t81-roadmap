@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-11-30T20:35:57Z",
+  "generated_at_utc": "2026-12-07T21:06:21Z",
   "blockers": {
-    "t81-foundation": "none",
+    "t81-foundation": "https://github.com/t81dev/t81-roadmap/issues/122",
     "t81-vm": "none",
     "t81-lang": "none",
     "t81-python": "none",
