@@ -1,6 +1,6 @@
 # Ecosystem Migration Dashboard
 
-Snapshot date: 2026-11-30.
+Snapshot date: 2026-12-07.
 
 ## Runtime Contract
 
@@ -22,18 +22,17 @@ Snapshot date: 2026-11-30.
 
 | Repo | Workflow | Latest Conclusion | Completed At (UTC) |
 | --- | --- | --- | --- |
-| `t81dev/t81-foundation` | `runtime-contract` | [success](https://github.com/t81dev/t81-foundation/actions/runs/46493693284) | 2026-11-30T19:18:22Z |
-| `t81dev/t81-vm` | `ecosystem-contract` | [success](https://github.com/t81dev/t81-vm/actions/runs/21809608188) | 2026-11-21T05:59:16Z |
+| `t81dev/t81-foundation` | `runtime-contract` | [success](https://github.com/t81dev/t81-foundation/actions/runs/47855010263) | 2026-12-07T15:31:15Z |
+| `t81dev/t81-vm` | `ecosystem-contract` | unknown | n/a |
 | `t81dev/t81-vm` | `ecosystem-compat-matrix` | [failure](https://github.com/t81dev/t81-vm/actions/runs/24229592638) | 2026-11-29T01:45:34Z |
-| `t81dev/t81-lang` | `ci` | [failure](https://github.com/t81dev/t81-lang/actions/runs/21839081919) | 2026-11-21T07:39:18Z |
-| `t81dev/t81-python` | `CI` | [success](https://github.com/t81dev/t81-python/actions/runs/21807280712) | 2026-11-21T05:47:47Z |
-| `t81dev/t81-docs` | `Docs Validate` | [success](https://github.com/t81dev/t81-docs/actions/runs/21807864177) | 2026-11-21T05:58:50Z |
+| `t81dev/t81-lang` | `ci` | unknown | n/a |
+| `t81dev/t81-python` | `CI` | unknown | n/a |
+| `t81dev/t81-docs` | `Docs Validate` | unknown | n/a |
 | `t81dev/t81-examples` | `runtime-v0.5-e2e` | [success](https://github.com/t81dev/t81-examples/actions/runs/24331129227) | 2026-11-29T05:21:19Z |
 
 ## Failing Checks
 
 - `t81dev/t81-vm` / `ecosystem-compat-matrix`: failure
-- `t81dev/t81-lang` / `ci`: failure
 
 ## Update Rule
 
