@@ -1,6 +1,6 @@
 # Ecosystem Migration Dashboard
 
-Snapshot date: 2026-12-07.
+Snapshot date: 2026-12-15.
 
 ## Runtime Contract
 
@@ -22,7 +22,7 @@ Snapshot date: 2026-12-07.
 
 | Repo | Workflow | Latest Conclusion | Completed At (UTC) |
 | --- | --- | --- | --- |
-| `t81dev/t81-foundation` | `runtime-contract` | [success](https://github.com/t81dev/t81-foundation/actions/runs/47855010263) | 2026-12-07T15:31:15Z |
+| `t81dev/t81-foundation` | `runtime-contract` | [success](https://github.com/t81dev/t81-foundation/actions/runs/49391316996) | 2026-12-14T20:59:25Z |
 | `t81dev/t81-vm` | `ecosystem-contract` | unknown | n/a |
 | `t81dev/t81-vm` | `ecosystem-compat-matrix` | [failure](https://github.com/t81dev/t81-vm/actions/runs/24229592638) | 2026-11-29T01:45:34Z |
 | `t81dev/t81-lang` | `ci` | unknown | n/a |
