@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T01:21:13Z",
+  "generated_at_utc": "2026-12-15T02:08:55Z",
   "runtime_contract": {
     "tag": "runtime-contract-v0.5",
     "contract_version": "2026-02-08-v5",
@@ -20,7 +20,7 @@
     "ternary-tools": "a7359f98a0218466a37755851f0610f2c2e3830b",
     "ternary-pager": "8d8ec206cac812bd52798a9fbddf40466ccc71e8",
     "t81-benchmarks": "106ef7f6e7e2831a15dcda5c47011904094b8ccc",
-    "t81-roadmap": "f775e88e45617608da3d63e92b6d5c2f3bda68ca"
+    "t81-roadmap": "d679e1a0a6cc0b8384e71de180babcefe8227b4f"
   },
   "ci_evidence": [
     {
